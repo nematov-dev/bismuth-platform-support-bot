@@ -1,0 +1,27 @@
+[Unit]
+Description=Bismuth Platform Telegram bot
+After=network-online.target postgresql.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+# TODO: change these two to match your server
+User=bismuth
+WorkingDirectory=/opt/bismuth_platform_bot
+
+# Runs the bot using the venv's python directly (no need to "activate")
+ExecStart=/opt/bismuth_platform_bot/venv/bin/python -m bot.main
+
+Restart=always
+RestartSec=5
+
+# .env is loaded by python-dotenv from WorkingDirectory automatically;
+# EnvironmentFile is kept as a fallback in case you prefer systemd to load it.
+# EnvironmentFile=/opt/bismuth_platform_bot/.env
+
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=bismuth-bot
+
+[Install]
+WantedBy=multi-user.target
