@@ -1,8 +1,8 @@
 """All user-facing UI strings, in Uzbek and Russian."""
 
 ROLE_LABELS = {
-    "entrepreneur": {"uz": "🧑‍💼 Tadbirkor", "ru": "🧑‍💼 Предприниматель"},
-    "declarant": {"uz": "📋 Deklarant", "ru": "📋 Декларант"},
+    "entrepreneur": {"uz": "🧑‍💼 TIF ishtirokchisi", "ru": "🧑‍💼 Участник ВЭД"},
+    "declarant": {"uz": "📋 Bojxona brokeri", "ru": "📋 Таможенный брокер"},
 }
 
 T = {

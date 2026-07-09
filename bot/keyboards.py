@@ -112,8 +112,8 @@ def channel_menu_keyboard(purpose: str, has_channel: bool) -> InlineKeyboardMark
 def fields_role_keyboard() -> InlineKeyboardMarkup:
     return InlineKeyboardMarkup(
         inline_keyboard=[
-            [InlineKeyboardButton(text="🧑‍💼 Tadbirkor", callback_data="admin:fields:role:entrepreneur")],
-            [InlineKeyboardButton(text="📋 Deklarant", callback_data="admin:fields:role:declarant")],
+            [InlineKeyboardButton(text="🧑‍💼 TIF ishtirokchisi", callback_data="admin:fields:role:entrepreneur")],
+            [InlineKeyboardButton(text="📋 Bojxona brokeri", callback_data="admin:fields:role:declarant")],
             [InlineKeyboardButton(text="⬅️ Orqaga", callback_data="admin:menu")],
         ]
     )
